@@ -28,6 +28,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 
 ## Hands-on learning
 
+- [Rattle, A to Z](https://github.com/Beig-Rules/awesome-rattle) - Explains contracts and proof obligations in English with Persian chapter summaries and a bilingual glossary.
 - [Rattle Playground](https://github.com/mikamika06/rattle-playground) - Browser editor that shows compiler messages and open proof goals alongside program output.
 - [Rattle Workshop](https://github.com/pete-builds/rattle-workshop) - Container setup for building the compiler once and reusing it across exercises.
 - [Rattlings](https://github.com/fkodom/rattlings) - Short exercises that progress from reading functions to completing proofs.
@@ -46,6 +47,7 @@ What happens when the implementation and its specification share the same mistak
 - [Rattle Contract Review](https://github.com/TheTradoor/rattle-contract-review) - Compares contracts across Git revisions and follows symlinks that can hide changes from a directory diff.
 
 ## Worked examples
+
 
 - [proven-fizzbuzz](https://github.com/g-br-l/proven-fizzbuzz) - Uses two rolling counters to implement a specification stated in terms of divisibility.
 - [rattle-automata](https://github.com/aarondcarr/rattle-automata) - Pairs a cellular automaton with a tiny compiler whose proof connects source programs to stack machine execution.
