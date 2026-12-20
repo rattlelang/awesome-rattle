@@ -28,6 +28,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 
 ## Hands-on learning
 
+- [Rattle by Example](https://rattlebyexample.com/) - Predict what one code change will do, then compare your answer with a recorded build, test or program run.
 - [Rattle Playground](https://github.com/mikamika06/rattle-playground) - Browser editor that shows compiler messages and open proof goals alongside program output.
 - [Rattle Workshop](https://github.com/pete-builds/rattle-workshop) - Container setup for building the compiler once and reusing it across exercises.
 - [Rattlings](https://github.com/fkodom/rattlings) - Short exercises that progress from reading functions to completing proofs.
