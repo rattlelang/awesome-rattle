@@ -35,6 +35,10 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 ## Development tools
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
+- [rattle-mac](https://github.com/saadfikri/rattle-mac) - Native macOS Apple Silicon toolchain with pre-compiled stdlib and 1.1s builds, no Docker or Rosetta needed.
+- [rattle-mac VS Code](https://marketplace.visualstudio.com/items?itemName=saadfikri.rattle-mac) - Syntax highlighting, inline diagnostics, snippets, and one-click build/run for Rattle on macOS.
+- [rattle-fmt](https://github.com/saadfikri/rattle-fmt) - Code formatter that normalises indentation, contract clauses and whitespace across Rattle source files.
+- [rattle-proof-coverage](https://github.com/saadfikri/rattle-proof-coverage) - Scans functions for requires and ensures contracts and generates a shields.io badge showing the proved fraction.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
 
 ## Contract review
