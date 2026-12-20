@@ -47,6 +47,7 @@ What happens when the implementation and its specification share the same mistak
 
 ## Worked examples
 
+- [coildiff](https://github.com/iluebbe/coildiff) - Myers' diff with a 23-line specification of the shortest edit script, and a proof that the greedy search finds one.
 - [proven-fizzbuzz](https://github.com/g-br-l/proven-fizzbuzz) - Uses two rolling counters to implement a specification stated in terms of divisibility.
 - [rattle-automata](https://github.com/aarondcarr/rattle-automata) - Pairs a cellular automaton with a tiny compiler whose proof connects source programs to stack machine execution.
 - [Rattletoads](https://github.com/sadovsky/rattletoads) - NES emulator in progress, starting with proofs for CPU loads and register transfers.
