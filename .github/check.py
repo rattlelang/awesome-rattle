@@ -9,15 +9,22 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY = re.compile(r"- \[([^\]]+)\]\((https://[^\s)]+)\) - ([A-Z0-9].*\.)")
 LINK = re.compile(r"\]\(([^)]+)\)")
+# This section is a reading sequence, so it is not alphabetical.
+LEARNING_ORDER = "Language and proofs"
+
+
+def sort_key(name):
+    return re.sub(r"[^a-z0-9]", "", name.casefold())
 
 
 def check(text):
     errors = []
     contents, headings, seen = [], [], {}
-    section = ""
+    section, previous = "", None
     for number, line in enumerate(text.splitlines(), 1):
         if line.startswith("## "):
             section = line[3:]
+            previous = None
             if section not in ("Contents", "Contributing"):
                 slug = re.sub(r"[^a-z0-9 -]", "", section.lower()).replace(" ", "-")
                 headings.append(f"- [{section}](#{slug})")
@@ -28,7 +35,11 @@ def check(text):
             if not entry:
                 errors.append(f"Line {number}: use the entry format in CONTRIBUTING.md")
                 continue
-            _, url, _ = entry.groups()
+            name, url, _ = entry.groups()
+            if section != LEARNING_ORDER:
+                if previous and sort_key(name) < sort_key(previous):
+                    errors.append(f"Line {number}: put {name} before {previous}")
+                previous = name
             parts = urlsplit(url)
             key = url.rstrip("/")
             if parts.netloc == "github.com":
