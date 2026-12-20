@@ -42,6 +42,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 What happens when the implementation and its specification share the same mistake?
 
 - [Guarantee Lab](https://github.com/trapperl/guarantee-lab) - Checks a function and its contract against an independent policy over all pairs of byte inputs.
+- [Ratchet](https://github.com/h1km4t1ll0/ratchet) - Keeps a generated tool’s contract fixed while an agent tries to repair its Rattle code.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Mutates implementations to reveal which incorrect versions still satisfy the contract.
 - [Rattle Contract Review](https://github.com/TheTradoor/rattle-contract-review) - Compares contracts across Git revisions and follows symlinks that can hide changes from a directory diff.
 
