@@ -21,10 +21,10 @@
 
 Rattle is an unmaintained research preview. This independent list highlights code worth studying. Inclusion does not certify a project’s proofs or its suitability for production.
 
-- [Rattle guide](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) - Introduces contracts, ownership and the proof obligations behind everyday operations.
-- [AnTT primer](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md) - Explains how to read a goal, write a proof term and ask a tactic to fill in a step.
-- [Build instructions](https://github.com/anthropics/rattle/blob/main/rattle/README.md) - Walks through bootstrapping the compiler on x86-64 Linux.
-- [Threat model](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) - Identifies trusted components, machine assumptions and known gaps in the guarantees.
+- [Rattle guide](https://github.com/rattlelang/rattle/blob/main/rattle/docs/GUIDE.md) - Introduces contracts, ownership and the proof obligations behind everyday operations.
+- [AnTT primer](https://github.com/rattlelang/rattle/blob/main/antt/docs/primer.md) - Explains how to read a goal, write a proof term and ask a tactic to fill in a step.
+- [Build instructions](https://github.com/rattlelang/rattle/blob/main/rattle/README.md) - Walks through bootstrapping the compiler on x86-64 Linux.
+- [Threat model](https://github.com/rattlelang/rattle/blob/main/rattle/docs/THREAT_MODEL.md) - Identifies trusted components, machine assumptions and known gaps in the guarantees.
 
 ## Hands-on learning
 
