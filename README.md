@@ -57,6 +57,7 @@ What happens when the implementation and its specification share the same mistak
 - [QEDB](https://github.com/relationalproof/qedb) - Experimental SQL database that documents which parts of its storage engine have checked contracts.
 - [rattle-png](https://github.com/image-rt/rattle-png) - PNG codec with proofs that all five scanline filters can be reversed.
 - [RattleWire](https://github.com/relationalproof/RattleWire) - HTTP and WebSocket library with examples of using the same handlers in a server or an existing event loop.
+- [ratwc](https://github.com/saromanov/ratwc) - Line and word counter with an AnTT proof that each SIMD mask bit is set exactly when its input byte matches the target.
 
 ## Contributing
 
