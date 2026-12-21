@@ -30,6 +30,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 
 - [Rattle Playground](https://github.com/mikamika06/rattle-playground) - Browser editor that shows compiler messages and open proof goals alongside program output.
 - [Rattle Workshop](https://github.com/pete-builds/rattle-workshop) - Container setup for building the compiler once and reusing it across exercises.
+- [Rattlify](https://hirademami.github.io/rattlify/) - Interactive puzzles show how a function can satisfy a contract yet return the wrong answer, then let you strengthen the contract.
 - [Rattlings](https://github.com/fkodom/rattlings) - Short exercises that progress from reading functions to completing proofs.
 
 ## Development tools
