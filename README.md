@@ -36,6 +36,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
+- [RattleMac](https://github.com/Etan330/rattle-mac) - Dual-engine macOS bridge and zero-dependency MCP server for running upstream x86-64 AnTT and Rattle workflows via OrbStack Rosetta 2 or SSH with leak-proof sync and local path remapping.
 
 ## Contract review
 
