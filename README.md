@@ -55,7 +55,9 @@ What happens when the implementation and its specification share the same mistak
 
 - [llm.rattle](https://github.com/bruce3401/llm.rattle) - Language model inference engine with a separate proof of the exact sum computed by its AVX-512 integer dot product.
 - [QEDB](https://github.com/relationalproof/qedb) - Experimental SQL database that documents which parts of its storage engine have checked contracts.
+- [rattle-async](https://github.com/danieljohnmorris/rattle-async) - Async networking runtime with AnTT contracts on its core scheduler, queue, timer, and DNS state machines; OS reactor drivers are built unproved.
 - [rattle-png](https://github.com/image-rt/rattle-png) - PNG codec with proofs that all five scanline filters can be reversed.
+- [rattle-tls](https://github.com/danieljohnmorris/rattle-tls) - TLS 1.3 client and server library with AnTT contracts on its handshake state machine, record bounds, and X.509 policy; cryptography and transport I/O are built unproved.
 - [RattleWire](https://github.com/relationalproof/RattleWire) - HTTP and WebSocket library with examples of using the same handlers in a server or an existing event loop.
 
 ## Contributing
