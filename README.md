@@ -44,6 +44,7 @@ What happens when the implementation and its specification share the same mistak
 - [Guarantee Lab](https://github.com/trapperl/guarantee-lab) - Checks a function and its contract against an independent policy over all pairs of byte inputs.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Mutates implementations to reveal which incorrect versions still satisfy the contract.
 - [Rattle Contract Review](https://github.com/TheTradoor/rattle-contract-review) - Compares contracts across Git revisions and follows symlinks that can hide changes from a directory diff.
+- [rattle-linalg](https://github.com/0xR3da/rattle-linalg) - Uses a matrix that becomes singular on rounding to compare proposed exact and floating-point solver contracts.
 
 ## Worked examples
 
