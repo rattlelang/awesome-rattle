@@ -35,6 +35,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 ## Development tools
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
+- [rattle-scales](https://github.com/adamm285-dev/rattle-scales) - Builds multi-crate workspaces without Bazel using a zero-axiom proved planner, enforces pre-step cache purges and lockfile hashes, and runs mutation-based specification audits.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
 
 ## Contract review
