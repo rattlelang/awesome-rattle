@@ -42,6 +42,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 What happens when the implementation and its specification share the same mistake?
 
 - [Guarantee Lab](https://github.com/trapperl/guarantee-lab) - Checks a function and its contract against an independent policy over all pairs of byte inputs.
+- [Maracas](https://github.com/mysticriverx/maracas) - Merges an agent's change to a Rattle port of LZ4's decoder only if it proves against a locked spec and still matches the original C on two million fuzzed inputs.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Mutates implementations to reveal which incorrect versions still satisfy the contract.
 - [Rattle Contract Review](https://github.com/TheTradoor/rattle-contract-review) - Compares contracts across Git revisions and follows symlinks that can hide changes from a directory diff.
 
