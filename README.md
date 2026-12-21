@@ -41,6 +41,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 
 What happens when the implementation and its specification share the same mistake?
 
+- [Definitely Proved](https://github.com/ndokutovich/definitely-proved) - Version-pinned external contracts for existing Rust crates, demonstrated by an explicit precondition that exposed a rounding bug in rounded-div.
 - [Guarantee Lab](https://github.com/trapperl/guarantee-lab) - Checks a function and its contract against an independent policy over all pairs of byte inputs.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Mutates implementations to reveal which incorrect versions still satisfy the contract.
 - [Rattle Contract Review](https://github.com/TheTradoor/rattle-contract-review) - Compares contracts across Git revisions and follows symlinks that can hide changes from a directory diff.
