@@ -55,6 +55,7 @@ What happens when the implementation and its specification share the same mistak
 
 - [llm.rattle](https://github.com/bruce3401/llm.rattle) - Language model inference engine with a separate proof of the exact sum computed by its AVX-512 integer dot product.
 - [QEDB](https://github.com/relationalproof/qedb) - Experimental SQL database that documents which parts of its storage engine have checked contracts.
+- [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrame library with CSV, Arrow IPC, Parquet, joins and lazy queries, carrying AnTT proofs for `left_join`, `group_sum`, rolling windows and cursor reads while file codecs and examples run unproved.
 - [rattle-png](https://github.com/image-rt/rattle-png) - PNG codec with proofs that all five scanline filters can be reversed.
 - [RattleWire](https://github.com/relationalproof/RattleWire) - HTTP and WebSocket library with examples of using the same handlers in a server or an existing event loop.
 
