@@ -43,6 +43,7 @@ What happens when the implementation and its specification share the same mistak
 
 - [Guarantee Lab](https://github.com/trapperl/guarantee-lab) - Checks a function and its contract against an independent policy over all pairs of byte inputs.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Mutates implementations to reveal which incorrect versions still satisfy the contract.
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Zero-dependency Rust static auditor and GitHub Action that checks `.rt`, `.antt`, Bazel, and `*.verdict.axioms` files for vacuous contracts, unproved targets, opted-in axioms, proof holes, and FFI boundaries without running AnTT.
 - [Rattle Contract Review](https://github.com/TheTradoor/rattle-contract-review) - Compares contracts across Git revisions and follows symlinks that can hide changes from a directory diff.
 
 ## Worked examples
