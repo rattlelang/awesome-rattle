@@ -35,6 +35,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 ## Development tools
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
+- [rattle-boundary](https://github.com/Folch/rattle-boundary) - Generates runtime checks from Rattle contracts so Rust callers can enforce preconditions before crossing into verified code.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
 
 ## Contract review
