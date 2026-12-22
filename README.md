@@ -34,6 +34,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 
 ## Development tools
 
+- [bend2rattle](https://github.com/audreyt/bend2rattle) - Translates Bend 2 programs into Rattle crates, with a contract and a proof for each function.
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
 
