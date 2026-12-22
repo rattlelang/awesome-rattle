@@ -35,6 +35,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 ## Development tools
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
+- [rattle-registry](https://github.com/papaonlegs/rattle-registry) - Bazel module registry that checks each entry's hash, upstream source and declared capabilities before `bazel_dep` can resolve it.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
 
 ## Contract review
