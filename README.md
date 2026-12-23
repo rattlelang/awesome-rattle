@@ -35,6 +35,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 ## Development tools
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
+- [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle) - Independent volunteer continuation of Rattle with a one-line installer for Linux, where `cargo-rattle new` makes a package that proves with one command, and for Windows, where programs build and run but nothing is proved.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
 
 ## Contract review
