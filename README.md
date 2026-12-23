@@ -54,6 +54,8 @@ What happens when the implementation and its specification share the same mistak
 ## Systems and libraries
 
 - [llm.rattle](https://github.com/bruce3401/llm.rattle) - Language model inference engine with a separate proof of the exact sum computed by its AVX-512 integer dot product.
+- [markitdown-rattle](https://github.com/apenugon/markitdown-rattle) - Zero-Python document-to-Markdown converter (DOCX, XLSX, PPTX, HTML, CSV, JSON, PDF) with a pure-Rattle ZIP/DEFLATE decoder and AnTT-proved zip-bomb and XXE guards.
+- [moviepy-rattle](https://github.com/apenugon/moviepy-rattle) - Zero-FFmpeg declarative motion-graphics compositor (PNG, GIF89a, YUV4MPEG2) with an AnTT spec-verified alpha-blending and timeline core.
 - [QEDB](https://github.com/relationalproof/qedb) - Experimental SQL database that documents which parts of its storage engine have checked contracts.
 - [rattle-png](https://github.com/image-rt/rattle-png) - PNG codec with proofs that all five scanline filters can be reversed.
 - [RattleWire](https://github.com/relationalproof/RattleWire) - HTTP and WebSocket library with examples of using the same handlers in a server or an existing event loop.
