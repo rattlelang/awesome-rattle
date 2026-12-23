@@ -53,6 +53,7 @@ What happens when the implementation and its specification share the same mistak
 
 ## Systems and libraries
 
+- [keydome](https://github.com/karpovantonme/keydome) - Claude Code mod whose last check before the model, whether any listed API key is still in the text, is proved in both directions.
 - [llm.rattle](https://github.com/bruce3401/llm.rattle) - Language model inference engine with a separate proof of the exact sum computed by its AVX-512 integer dot product.
 - [QEDB](https://github.com/relationalproof/qedb) - Experimental SQL database that documents which parts of its storage engine have checked contracts.
 - [rattle-png](https://github.com/image-rt/rattle-png) - PNG codec with proofs that all five scanline filters can be reversed.
