@@ -36,6 +36,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
+- [RattleStack](https://github.com/rattle-stack/tools) - Command-line tool that adds a published library to a project by exact release and shows which contracts change before an upgrade.
 
 ## Contract review
 
