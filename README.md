@@ -44,7 +44,6 @@ What happens when the implementation and its specification share the same mistak
 - [Guarantee Lab](https://github.com/trapperl/guarantee-lab) - Checks a function and its contract against an independent policy over all pairs of byte inputs.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Mutates implementations to reveal which incorrect versions still satisfy the contract.
 - [Rattle Contract Review](https://github.com/TheTradoor/rattle-contract-review) - Compares contracts across Git revisions and follows symlinks that can hide changes from a directory diff.
-- [rattle-graph](https://github.com/0xR3da/rattle-graph) - Shows how an unreachable zero-weight cycle can fool a draft shortest-path contract and how a hop count rules it out.
 
 ## Worked examples
 
@@ -56,6 +55,7 @@ What happens when the implementation and its specification share the same mistak
 
 - [llm.rattle](https://github.com/bruce3401/llm.rattle) - Language model inference engine with a separate proof of the exact sum computed by its AVX-512 integer dot product.
 - [QEDB](https://github.com/relationalproof/qedb) - Experimental SQL database that documents which parts of its storage engine have checked contracts.
+- [rattle-graph](https://github.com/0xR3da/rattle-graph) - Proves when a compressed sparse row exists and how many outgoing edges it contains.
 - [rattle-png](https://github.com/image-rt/rattle-png) - PNG codec with proofs that all five scanline filters can be reversed.
 - [RattleWire](https://github.com/relationalproof/RattleWire) - HTTP and WebSocket library with examples of using the same handlers in a server or an existing event loop.
 
