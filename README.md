@@ -47,6 +47,7 @@ What happens when the implementation and its specification share the same mistak
 
 ## Worked examples
 
+- [never-both-green](https://github.com/hellosifat-dev/never-both-green) - A traffic signal controller with a proof that two conflicting directions never have the right of way at once, checked against seven deliberately broken versions.
 - [proven-fizzbuzz](https://github.com/g-br-l/proven-fizzbuzz) - Uses two rolling counters to implement a specification stated in terms of divisibility.
 - [rattle-automata](https://github.com/aarondcarr/rattle-automata) - Pairs a cellular automaton with a tiny compiler whose proof connects source programs to stack machine execution.
 - [Rattletoads](https://github.com/sadovsky/rattletoads) - NES emulator in progress, starting with proofs for CPU loads and register transfers.
