@@ -35,6 +35,7 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 ## Development tools
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
+- [rattle-anything](https://github.com/fatihuzuntas/rattle-anything) - Command-line tool that records a Python function, replays the same inputs on its Rattle port, and has Rattle prove the contracts you accept.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
 
 ## Contract review
