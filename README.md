@@ -35,6 +35,9 @@ Rattle is an unmaintained research preview. This independent list highlights cod
 ## Development tools
 
 - [hiss](https://github.com/mikamika06/hiss) - Command-line tool for building, testing and proving crates in a workspace.
+- [rattle-docker](https://github.com/nwnuyhs/rattle-docker) - Prebuilt Docker images for the Rattle toolchain: a smaller image for builds without proof checking and a full image that runs `rattle-run --proved` without a local bootstrap.
+- [rattle-doctor](https://github.com/Zdgsd/rattle-doctor) - Checks whether a machine and checkout meet Rattle's documented requirements, then prints the concrete remediation commands.
+- [rattle-pm](https://github.com/Zdgsd/rattle-pm) - A Git-first package manager that pins revisions and canonical package-tree hashes in a lockfile and runs the local AnTT checker over the project's specs.
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server that places open proof goals next to the source lines that produced them.
 
 ## Contract review
