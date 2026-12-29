@@ -54,6 +54,7 @@ What happens when the implementation and its specification share the same mistak
 ## Systems and libraries
 
 - [llm.rattle](https://github.com/bruce3401/llm.rattle) - Language model inference engine with a separate proof of the exact sum computed by its AVX-512 integer dot product.
+- [Open Rattle](https://github.com/openrattleorg/rattle) - Community fork of Rattle that takes pull requests; read `rattle/docs/GUIDE.md` first.
 - [QEDB](https://github.com/relationalproof/qedb) - Experimental SQL database that documents which parts of its storage engine have checked contracts.
 - [rattle-png](https://github.com/image-rt/rattle-png) - PNG codec with proofs that all five scanline filters can be reversed.
 - [RattleWire](https://github.com/relationalproof/RattleWire) - HTTP and WebSocket library with examples of using the same handlers in a server or an existing event loop.
