@@ -53,6 +53,7 @@ What happens when the implementation and its specification share the same mistak
 
 ## Systems and libraries
 
+- [Clamp](https://github.com/mansoor-mamnoon/clamp) - Extracts zip and tar files, with contracts that keep each written path inside the target folder and the total size under a limit.
 - [llm.rattle](https://github.com/bruce3401/llm.rattle) - Language model inference engine with a separate proof of the exact sum computed by its AVX-512 integer dot product.
 - [QEDB](https://github.com/relationalproof/qedb) - Experimental SQL database that documents which parts of its storage engine have checked contracts.
 - [rattle-png](https://github.com/image-rt/rattle-png) - PNG codec with proofs that all five scanline filters can be reversed.
